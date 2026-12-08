@@ -1,11 +1,11 @@
 {
-  "version": "0.1.15",
-  "notes": "Wattle Notes 0.1.15 developer alpha. Google sign-in is configured in macOS, Linux and Windows distribution builds; standard release commands reject missing Google client configuration and native executables are checked before packaging upload. Download Linux x64 DEB and Windows x64 EXE/MSI installers from the matching GitHub release. macOS Apple Silicon in-app updates retain the established signing key and signed-version checks. Legacy note identity fields and application/credential identifiers remain stable to preserve existing notebooks, sync history and saved connections. Mostly vibe coded with AI assistance. The Mac bundle is ad-hoc signed, not Apple Developer ID signed or notarized; Windows installers are unsigned. Packaged Windows/Linux interactive sign-in and sync acceptance remain pending.",
-  "pub_date": "2026-12-08T09:14:02.253Z",
+  "version": "0.1.16",
+  "notes": "Wattle Notes 0.1.16 developer alpha. Google sign-in is configured in macOS, Linux and Windows distribution builds; standard release commands reject missing Google client configuration and native executables are checked before packaging upload. Download Linux x64 DEB and Windows x64 EXE/MSI installers from the matching GitHub release. macOS Apple Silicon in-app updates retain the established signing key and signed-version checks. Legacy note identity fields and application/credential identifiers remain stable to preserve existing notebooks, sync history and saved connections. Mostly vibe coded with AI assistance. The Mac bundle is ad-hoc signed, not Apple Developer ID signed or notarized; Windows installers are unsigned. Packaged Windows/Linux interactive sign-in and sync acceptance remain pending.",
+  "pub_date": "2026-12-08T09:24:59.478Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFRwL3ZxSDU4UmtPQUdoZDlEb0YzZE5VWWlnUk9JNXdzR3p1bUxES2lXbmUxVTgvZmQ2dDRjd0RkNnNvTW53dzhOeSt4OWpJaEpScHl6VkowRDlyRUVybnVjUkcrSVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIxMTg3CWZpbGU6V2F0dGxlIE5vdGVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTUKT3d1UHRlb2lLOEM1VmQzcVRQdzFRLzZQRUpoTEZzK3duUWFMN3Rvd3RkMmxqaWNvaUM5dEJXMjZGaVlPUGtxcEllZGhob1FCT2VuUmhXMWIrQ0lpQ1E9PQo=",
-      "url": "https://github.com/protoray/wattle-notes/releases/download/v0.1.15-alpha.2/wattle-notes-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMFRwL3ZxSDU4UmcvdFpOaHIwYWtzRHhsdE01SzhhL0l5R2VETmtBZTNlQk93b0FFSmVtNzc3VDhXMGNhWm8yVGV1S2VWcWJ4cHZXSDM0dkRpLzhUWEJ5NWdJY1RUNmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzIxODY1CWZpbGU6V2F0dGxlIE5vdGVzLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMTYKSzc2WXJhWEE1a1dseGVWNzlHZnM1Z3U2emdEcW1namZseFN5bmlGZit2Z1ZHY3llWGlDanhDRXZQbitxRzdzWEJXWVVOQXBtS3M1VDdhN09Ra3FyQ0E9PQo=",
+      "url": "https://github.com/protoray/wattle-notes/releases/download/v0.1.16-alpha.1/wattle-notes-macos-arm64.app.tar.gz"
     }
   }
 }
