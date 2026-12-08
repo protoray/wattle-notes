@@ -1,4 +1,4 @@
-name: Configured Linux and Windows packages
+name: Configured Linux, Windows and macOS packages
 
 # Maintainer-triggered packaging only; PR checks never receive OAuth parameters.
 on:
@@ -24,6 +24,11 @@ jobs:
             bundles: nsis,msi
             executable: wattle-notes.exe
             platform: windows-x64
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            bundles: app
+            executable: wattle-notes
+            platform: macos-arm64
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -60,6 +65,8 @@ jobs:
         env:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+      - if: runner.os == 'macOS'
+        run: ditto -c -k --keepParent --norsrc "src-tauri/target/${{ matrix.target }}/release/bundle/macos/Wattle Notes.app" "wattle-notes-macos-arm64.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: wattle-notes-${{ matrix.platform }}-${{ github.sha }}
@@ -69,3 +76,4 @@ jobs:
             src-tauri/target/${{ matrix.target }}/release/bundle/deb/*.deb
             src-tauri/target/${{ matrix.target }}/release/bundle/nsis/*.exe
             src-tauri/target/${{ matrix.target }}/release/bundle/msi/*.msi
+            wattle-notes-macos-arm64.zip
