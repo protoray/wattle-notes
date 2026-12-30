@@ -498,10 +498,10 @@
   {
     "ecosystem": "cargo",
     "name": "cookie",
-    "version": "0.18.2",
+    "version": "0.18.3",
     "license": "MIT OR Apache-2.0",
     "development": false,
-    "notice": "docs/dependency-licenses/cargo-cookie-0.18.2.txt"
+    "notice": "docs/dependency-licenses/cargo-cookie-0.18.3.txt"
   },
   {
     "ecosystem": "cargo",
@@ -4833,6 +4833,14 @@
   },
   {
     "ecosystem": "npm",
+    "name": "@isaacs/nonrecursive-glob-match",
+    "version": "1.1.14",
+    "license": "BlueOak-1.0.0",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-isaacs-nonrecursive-glob-match-1.1.14.txt"
+  },
+  {
+    "ecosystem": "npm",
     "name": "@jridgewell/resolve-uri",
     "version": "3.1.2",
     "license": "MIT",
@@ -4922,10 +4930,10 @@
   {
     "ecosystem": "npm",
     "name": "@oxc-project/types",
-    "version": "0.153.0",
+    "version": "0.164.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-oxc-project-types-0.153.0.txt"
+    "notice": "docs/dependency-licenses/npm-oxc-project-types-0.164.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -4938,10 +4946,10 @@
   {
     "ecosystem": "npm",
     "name": "@rolldown/binding-darwin-arm64",
-    "version": "1.2.13",
+    "version": "1.6.0",
     "license": "MIT",
     "development": true,
-    "notice": null
+    "notice": "docs/dependency-licenses/npm-rolldown-binding-darwin-arm64-1.6.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5090,82 +5098,82 @@
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/eslint-plugin",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-eslint-plugin-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-eslint-plugin-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/parser",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-parser-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-parser-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/project-service",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-project-service-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-project-service-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/scope-manager",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-scope-manager-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-scope-manager-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/tsconfig-utils",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-tsconfig-utils-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-tsconfig-utils-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/type-utils",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-type-utils-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-type-utils-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/types",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-types-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-types-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/typescript-estree",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-typescript-estree-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-typescript-estree-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/utils",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-utils-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-utils-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "@typescript-eslint/visitor-keys",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-visitor-keys-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-visitor-keys-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5314,10 +5322,10 @@
   {
     "ecosystem": "npm",
     "name": "brace-expansion",
-    "version": "5.0.12",
+    "version": "5.1.6",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-brace-expansion-5.0.12.txt"
+    "notice": "docs/dependency-licenses/npm-brace-expansion-5.1.6.txt"
   },
   {
     "ecosystem": "npm",
@@ -5386,10 +5394,10 @@
   {
     "ecosystem": "npm",
     "name": "cross-spawn",
-    "version": "7.0.6",
+    "version": "7.1.2",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-cross-spawn-7.0.6.txt"
+    "notice": "docs/dependency-licenses/npm-cross-spawn-7.1.2.txt"
   },
   {
     "ecosystem": "npm",
@@ -5466,10 +5474,10 @@
   {
     "ecosystem": "npm",
     "name": "dompurify",
-    "version": "3.4.17",
+    "version": "3.5.0",
     "license": "(MPL-2.0 OR Apache-2.0)",
     "development": false,
-    "notice": "docs/dependency-licenses/npm-dompurify-3.4.17.txt"
+    "notice": "docs/dependency-licenses/npm-dompurify-3.5.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5746,10 +5754,10 @@
   {
     "ecosystem": "npm",
     "name": "ignore",
-    "version": "7.0.12",
+    "version": "7.0.17",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-ignore-7.0.12.txt"
+    "notice": "docs/dependency-licenses/npm-ignore-7.0.17.txt"
   },
   {
     "ecosystem": "npm",
@@ -5938,10 +5946,10 @@
   {
     "ecosystem": "npm",
     "name": "minimatch",
-    "version": "10.2.6",
+    "version": "11.0.31",
     "license": "BlueOak-1.0.0",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-minimatch-10.2.6.txt"
+    "notice": "docs/dependency-licenses/npm-minimatch-11.0.31.txt"
   },
   {
     "ecosystem": "npm",
@@ -6082,10 +6090,10 @@
   {
     "ecosystem": "npm",
     "name": "postcss",
-    "version": "8.5.29",
+    "version": "8.5.35",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-postcss-8.5.29.txt"
+    "notice": "docs/dependency-licenses/npm-postcss-8.5.35.txt"
   },
   {
     "ecosystem": "npm",
@@ -6154,10 +6162,10 @@
   {
     "ecosystem": "npm",
     "name": "rolldown",
-    "version": "1.2.13",
+    "version": "1.6.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-rolldown-1.2.13.txt"
+    "notice": "docs/dependency-licenses/npm-rolldown-1.6.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -6194,10 +6202,10 @@
   {
     "ecosystem": "npm",
     "name": "semver",
-    "version": "7.8.5",
+    "version": "7.8.6",
     "license": "ISC",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-semver-7.8.5.txt"
+    "notice": "docs/dependency-licenses/npm-semver-7.8.6.txt"
   },
   {
     "ecosystem": "npm",
@@ -6218,10 +6226,10 @@
   {
     "ecosystem": "npm",
     "name": "source-map-js",
-    "version": "1.2.2",
+    "version": "1.3.0",
     "license": "BSD-3-Clause",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-source-map-js-1.2.2.txt"
+    "notice": "docs/dependency-licenses/npm-source-map-js-1.3.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -6338,10 +6346,10 @@
   {
     "ecosystem": "npm",
     "name": "typescript-eslint",
-    "version": "8.71.1",
+    "version": "8.74.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-typescript-eslint-8.71.1.txt"
+    "notice": "docs/dependency-licenses/npm-typescript-eslint-8.74.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -6370,10 +6378,10 @@
   {
     "ecosystem": "npm",
     "name": "vite",
-    "version": "8.3.4",
+    "version": "8.4.6",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-vite-8.3.4.txt"
+    "notice": "docs/dependency-licenses/npm-vite-8.4.6.txt"
   },
   {
     "ecosystem": "npm",
@@ -6458,10 +6466,10 @@
   {
     "ecosystem": "npm",
     "name": "ws",
-    "version": "8.22.0",
+    "version": "8.23.1",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-ws-8.22.0.txt"
+    "notice": "docs/dependency-licenses/npm-ws-8.23.1.txt"
   },
   {
     "ecosystem": "npm",

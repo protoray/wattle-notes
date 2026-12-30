@@ -70,7 +70,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | cargo | cipher 0.4.4 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-cipher-0.4.4.txt) |
 | cargo | combine 4.6.8 | MIT | [License text](docs/dependency-licenses/cargo-combine-4.6.8.txt) |
 | cargo | concurrent-queue 2.5.0 | Apache-2.0 OR MIT | [License text](docs/dependency-licenses/cargo-concurrent-queue-2.5.0.txt) |
-| cargo | cookie 0.18.2 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-cookie-0.18.2.txt) |
+| cargo | cookie 0.18.3 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-cookie-0.18.3.txt) |
 | cargo | core-foundation-sys 0.8.7 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-core-foundation-sys-0.8.7.txt) |
 | cargo | core-foundation 0.10.1 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-core-foundation-0.10.1.txt) |
 | cargo | core-foundation 0.9.4 | MIT OR Apache-2.0 | [License text](docs/dependency-licenses/cargo-core-foundation-0.9.4.txt) |
@@ -612,6 +612,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | @humanfs/types 0.15.0 | Apache-2.0 | Package source |
 | npm | @humanwhocodes/module-importer 1.0.1 | Apache-2.0 | [License text](docs/dependency-licenses/npm-humanwhocodes-module-importer-1.0.1.txt) |
 | npm | @humanwhocodes/retry 0.4.3 | Apache-2.0 | [License text](docs/dependency-licenses/npm-humanwhocodes-retry-0.4.3.txt) |
+| npm | @isaacs/nonrecursive-glob-match 1.1.14 | BlueOak-1.0.0 | [License text](docs/dependency-licenses/npm-isaacs-nonrecursive-glob-match-1.1.14.txt) |
 | npm | @jridgewell/resolve-uri 3.1.2 | MIT | [License text](docs/dependency-licenses/npm-jridgewell-resolve-uri-3.1.2.txt) |
 | npm | @jridgewell/sourcemap-codec 1.6.0 | MIT | [License text](docs/dependency-licenses/npm-jridgewell-sourcemap-codec-1.6.0.txt) |
 | npm | @jridgewell/trace-mapping 0.3.31 | MIT | [License text](docs/dependency-licenses/npm-jridgewell-trace-mapping-0.3.31.txt) |
@@ -623,9 +624,9 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | @lezer/lr 1.4.11 | MIT | [License text](docs/dependency-licenses/npm-lezer-lr-1.4.11.txt) |
 | npm | @lezer/markdown 1.8.0 | MIT | [License text](docs/dependency-licenses/npm-lezer-markdown-1.8.0.txt) |
 | npm | @marijn/find-cluster-break 1.0.4 | MIT | [License text](docs/dependency-licenses/npm-marijn-find-cluster-break-1.0.4.txt) |
-| npm | @oxc-project/types 0.153.0 | MIT | [License text](docs/dependency-licenses/npm-oxc-project-types-0.153.0.txt) |
+| npm | @oxc-project/types 0.164.0 | MIT | [License text](docs/dependency-licenses/npm-oxc-project-types-0.164.0.txt) |
 | npm | @playwright/test 1.64.0 | Apache-2.0 | [License text](docs/dependency-licenses/npm-playwright-test-1.64.0.txt) |
-| npm | @rolldown/binding-darwin-arm64 1.2.13 | MIT | Package source |
+| npm | @rolldown/binding-darwin-arm64 1.6.0 | MIT | [License text](docs/dependency-licenses/npm-rolldown-binding-darwin-arm64-1.6.0.txt) |
 | npm | @rolldown/pluginutils 1.0.1 | MIT | [License text](docs/dependency-licenses/npm-rolldown-pluginutils-1.0.1.txt) |
 | npm | @tauri-apps/api 2.12.3 | Apache-2.0 OR MIT | [License text](docs/dependency-licenses/npm-tauri-apps-api-2.12.3.txt) |
 | npm | @tauri-apps/cli-darwin-arm64 2.12.2 | Apache-2.0 OR MIT | Package source |
@@ -644,16 +645,16 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | @types/react-dom 19.3.0 | MIT | [License text](docs/dependency-licenses/npm-types-react-dom-19.3.0.txt) |
 | npm | @types/react 19.3.0 | MIT | [License text](docs/dependency-licenses/npm-types-react-19.3.0.txt) |
 | npm | @types/trusted-types 2.0.7 | MIT | [License text](docs/dependency-licenses/npm-types-trusted-types-2.0.7.txt) |
-| npm | @typescript-eslint/eslint-plugin 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-eslint-plugin-8.71.1.txt) |
-| npm | @typescript-eslint/parser 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-parser-8.71.1.txt) |
-| npm | @typescript-eslint/project-service 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-project-service-8.71.1.txt) |
-| npm | @typescript-eslint/scope-manager 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-scope-manager-8.71.1.txt) |
-| npm | @typescript-eslint/tsconfig-utils 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-tsconfig-utils-8.71.1.txt) |
-| npm | @typescript-eslint/type-utils 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-type-utils-8.71.1.txt) |
-| npm | @typescript-eslint/types 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-types-8.71.1.txt) |
-| npm | @typescript-eslint/typescript-estree 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-typescript-estree-8.71.1.txt) |
-| npm | @typescript-eslint/utils 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-utils-8.71.1.txt) |
-| npm | @typescript-eslint/visitor-keys 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-visitor-keys-8.71.1.txt) |
+| npm | @typescript-eslint/eslint-plugin 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-eslint-plugin-8.74.0.txt) |
+| npm | @typescript-eslint/parser 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-parser-8.74.0.txt) |
+| npm | @typescript-eslint/project-service 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-project-service-8.74.0.txt) |
+| npm | @typescript-eslint/scope-manager 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-scope-manager-8.74.0.txt) |
+| npm | @typescript-eslint/tsconfig-utils 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-tsconfig-utils-8.74.0.txt) |
+| npm | @typescript-eslint/type-utils 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-type-utils-8.74.0.txt) |
+| npm | @typescript-eslint/types 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-types-8.74.0.txt) |
+| npm | @typescript-eslint/typescript-estree 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-typescript-estree-8.74.0.txt) |
+| npm | @typescript-eslint/utils 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-utils-8.74.0.txt) |
+| npm | @typescript-eslint/visitor-keys 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-visitor-keys-8.74.0.txt) |
 | npm | @uiw/codemirror-extensions-basic-setup 4.25.12 | MIT | Package source |
 | npm | @uiw/react-codemirror 4.25.12 | MIT | Package source |
 | npm | @vitejs/plugin-react 6.1.2 | MIT | [License text](docs/dependency-licenses/npm-vitejs-plugin-react-6.1.2.txt) |
@@ -672,7 +673,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | balanced-match 1.0.2 | MIT | [License text](docs/dependency-licenses/npm-balanced-match-1.0.2.txt) |
 | npm | balanced-match 4.0.4 | MIT | [License text](docs/dependency-licenses/npm-balanced-match-4.0.4.txt) |
 | npm | brace-expansion 1.1.21 | MIT | [License text](docs/dependency-licenses/npm-brace-expansion-1.1.21.txt) |
-| npm | brace-expansion 5.0.12 | MIT | [License text](docs/dependency-licenses/npm-brace-expansion-5.0.12.txt) |
+| npm | brace-expansion 5.1.6 | MIT | [License text](docs/dependency-licenses/npm-brace-expansion-5.1.6.txt) |
 | npm | callsites 3.1.0 | MIT | [License text](docs/dependency-licenses/npm-callsites-3.1.0.txt) |
 | npm | chai 6.3.0 | MIT | [License text](docs/dependency-licenses/npm-chai-6.3.0.txt) |
 | npm | chalk 4.1.2 | MIT | [License text](docs/dependency-licenses/npm-chalk-4.1.2.txt) |
@@ -681,7 +682,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | color-name 1.1.4 | MIT | [License text](docs/dependency-licenses/npm-color-name-1.1.4.txt) |
 | npm | concat-map 0.0.1 | MIT | [License text](docs/dependency-licenses/npm-concat-map-0.0.1.txt) |
 | npm | crelt 1.0.7 | MIT | [License text](docs/dependency-licenses/npm-crelt-1.0.7.txt) |
-| npm | cross-spawn 7.0.6 | MIT | [License text](docs/dependency-licenses/npm-cross-spawn-7.0.6.txt) |
+| npm | cross-spawn 7.1.2 | MIT | [License text](docs/dependency-licenses/npm-cross-spawn-7.1.2.txt) |
 | npm | cssstyle 4.6.0 | MIT | [License text](docs/dependency-licenses/npm-cssstyle-4.6.0.txt) |
 | npm | csstype 3.2.3 | MIT | [License text](docs/dependency-licenses/npm-csstype-3.2.3.txt) |
 | npm | data-urls 5.0.0 | MIT | [License text](docs/dependency-licenses/npm-data-urls-5.0.0.txt) |
@@ -691,7 +692,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | dequal 2.0.3 | MIT | [License text](docs/dependency-licenses/npm-dequal-2.0.3.txt) |
 | npm | detect-libc 2.1.2 | Apache-2.0 | [License text](docs/dependency-licenses/npm-detect-libc-2.1.2.txt) |
 | npm | dom-accessibility-api 0.5.16 | MIT | [License text](docs/dependency-licenses/npm-dom-accessibility-api-0.5.16.txt) |
-| npm | dompurify 3.4.17 | (MPL-2.0 OR Apache-2.0) | [License text](docs/dependency-licenses/npm-dompurify-3.4.17.txt) |
+| npm | dompurify 3.5.0 | (MPL-2.0 OR Apache-2.0) | [License text](docs/dependency-licenses/npm-dompurify-3.5.0.txt) |
 | npm | entities 6.0.1 | BSD-2-Clause | [License text](docs/dependency-licenses/npm-entities-6.0.1.txt) |
 | npm | es-module-lexer 2.3.2 | MIT | [License text](docs/dependency-licenses/npm-es-module-lexer-2.3.2.txt) |
 | npm | escape-string-regexp 4.0.0 | MIT | [License text](docs/dependency-licenses/npm-escape-string-regexp-4.0.0.txt) |
@@ -726,7 +727,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | https-proxy-agent 7.0.6 | MIT | [License text](docs/dependency-licenses/npm-https-proxy-agent-7.0.6.txt) |
 | npm | iconv-lite 0.6.3 | MIT | [License text](docs/dependency-licenses/npm-iconv-lite-0.6.3.txt) |
 | npm | ignore 5.3.2 | MIT | [License text](docs/dependency-licenses/npm-ignore-5.3.2.txt) |
-| npm | ignore 7.0.12 | MIT | [License text](docs/dependency-licenses/npm-ignore-7.0.12.txt) |
+| npm | ignore 7.0.17 | MIT | [License text](docs/dependency-licenses/npm-ignore-7.0.17.txt) |
 | npm | import-fresh 3.3.1 | MIT | [License text](docs/dependency-licenses/npm-import-fresh-3.3.1.txt) |
 | npm | imurmurhash 0.1.4 | MIT | Package source |
 | npm | is-extglob 2.1.1 | MIT | [License text](docs/dependency-licenses/npm-is-extglob-2.1.1.txt) |
@@ -750,7 +751,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | lz-string 1.5.0 | MIT | [License text](docs/dependency-licenses/npm-lz-string-1.5.0.txt) |
 | npm | magic-string 1.4.3 | MIT | [License text](docs/dependency-licenses/npm-magic-string-1.4.3.txt) |
 | npm | marked 15.0.12 | MIT | [License text](docs/dependency-licenses/npm-marked-15.0.12.txt) |
-| npm | minimatch 10.2.6 | BlueOak-1.0.0 | [License text](docs/dependency-licenses/npm-minimatch-10.2.6.txt) |
+| npm | minimatch 11.0.31 | BlueOak-1.0.0 | [License text](docs/dependency-licenses/npm-minimatch-11.0.31.txt) |
 | npm | minimatch 3.1.5 | ISC | [License text](docs/dependency-licenses/npm-minimatch-3.1.5.txt) |
 | npm | ms 2.1.3 | MIT | [License text](docs/dependency-licenses/npm-ms-2.1.3.txt) |
 | npm | nanoid 3.3.20 | MIT | [License text](docs/dependency-licenses/npm-nanoid-3.3.20.txt) |
@@ -768,7 +769,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | picomatch 4.0.7 | MIT | [License text](docs/dependency-licenses/npm-picomatch-4.0.7.txt) |
 | npm | playwright-core 1.64.0 | Apache-2.0 | [License text](docs/dependency-licenses/npm-playwright-core-1.64.0.txt) |
 | npm | playwright 1.64.0 | Apache-2.0 | [License text](docs/dependency-licenses/npm-playwright-1.64.0.txt) |
-| npm | postcss 8.5.29 | MIT | [License text](docs/dependency-licenses/npm-postcss-8.5.29.txt) |
+| npm | postcss 8.5.35 | MIT | [License text](docs/dependency-licenses/npm-postcss-8.5.35.txt) |
 | npm | prelude-ls 1.2.1 | MIT | [License text](docs/dependency-licenses/npm-prelude-ls-1.2.1.txt) |
 | npm | prettier 3.9.10 | MIT | [License text](docs/dependency-licenses/npm-prettier-3.9.10.txt) |
 | npm | pretty-format 27.5.1 | MIT | [License text](docs/dependency-licenses/npm-pretty-format-27.5.1.txt) |
@@ -777,15 +778,15 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | react-is 17.0.2 | MIT | [License text](docs/dependency-licenses/npm-react-is-17.0.2.txt) |
 | npm | react 19.3.0 | MIT | [License text](docs/dependency-licenses/npm-react-19.3.0.txt) |
 | npm | resolve-from 4.0.0 | MIT | [License text](docs/dependency-licenses/npm-resolve-from-4.0.0.txt) |
-| npm | rolldown 1.2.13 | MIT | [License text](docs/dependency-licenses/npm-rolldown-1.2.13.txt) |
+| npm | rolldown 1.6.0 | MIT | [License text](docs/dependency-licenses/npm-rolldown-1.6.0.txt) |
 | npm | rrweb-cssom 0.8.0 | MIT | [License text](docs/dependency-licenses/npm-rrweb-cssom-0.8.0.txt) |
 | npm | safer-buffer 2.1.2 | MIT | [License text](docs/dependency-licenses/npm-safer-buffer-2.1.2.txt) |
 | npm | saxes 6.0.0 | ISC | Package source |
 | npm | scheduler 0.28.0 | MIT | [License text](docs/dependency-licenses/npm-scheduler-0.28.0.txt) |
-| npm | semver 7.8.5 | ISC | [License text](docs/dependency-licenses/npm-semver-7.8.5.txt) |
+| npm | semver 7.8.6 | ISC | [License text](docs/dependency-licenses/npm-semver-7.8.6.txt) |
 | npm | shebang-command 2.0.0 | MIT | [License text](docs/dependency-licenses/npm-shebang-command-2.0.0.txt) |
 | npm | shebang-regex 3.0.0 | MIT | [License text](docs/dependency-licenses/npm-shebang-regex-3.0.0.txt) |
-| npm | source-map-js 1.2.2 | BSD-3-Clause | [License text](docs/dependency-licenses/npm-source-map-js-1.2.2.txt) |
+| npm | source-map-js 1.3.0 | BSD-3-Clause | [License text](docs/dependency-licenses/npm-source-map-js-1.3.0.txt) |
 | npm | std-env 4.3.0 | MIT | [License text](docs/dependency-licenses/npm-std-env-4.3.0.txt) |
 | npm | strip-json-comments 3.1.1 | MIT | [License text](docs/dependency-licenses/npm-strip-json-comments-3.1.1.txt) |
 | npm | style-mod 4.1.4 | MIT | [License text](docs/dependency-licenses/npm-style-mod-4.1.4.txt) |
@@ -800,11 +801,11 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | tr46 5.1.1 | MIT | [License text](docs/dependency-licenses/npm-tr46-5.1.1.txt) |
 | npm | ts-api-utils 2.5.0 | MIT | [License text](docs/dependency-licenses/npm-ts-api-utils-2.5.0.txt) |
 | npm | type-check 0.4.0 | MIT | [License text](docs/dependency-licenses/npm-type-check-0.4.0.txt) |
-| npm | typescript-eslint 8.71.1 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-8.71.1.txt) |
+| npm | typescript-eslint 8.74.0 | MIT | [License text](docs/dependency-licenses/npm-typescript-eslint-8.74.0.txt) |
 | npm | typescript 5.8.3 | Apache-2.0 | [License text](docs/dependency-licenses/npm-typescript-5.8.3.txt) |
 | npm | undici-types 6.21.0 | MIT | [License text](docs/dependency-licenses/npm-undici-types-6.21.0.txt) |
 | npm | uri-js 4.4.1 | BSD-2-Clause | [License text](docs/dependency-licenses/npm-uri-js-4.4.1.txt) |
-| npm | vite 8.3.4 | MIT | [License text](docs/dependency-licenses/npm-vite-8.3.4.txt) |
+| npm | vite 8.4.6 | MIT | [License text](docs/dependency-licenses/npm-vite-8.4.6.txt) |
 | npm | vitest 5.0.4 | MIT | [License text](docs/dependency-licenses/npm-vitest-5.0.4.txt) |
 | npm | w3c-keyname 2.2.8 | MIT | [License text](docs/dependency-licenses/npm-w3c-keyname-2.2.8.txt) |
 | npm | w3c-xmlserializer 5.0.0 | MIT | [License text](docs/dependency-licenses/npm-w3c-xmlserializer-5.0.0.txt) |
@@ -815,7 +816,7 @@ Bundled SQLite is public domain; libsqlite3-sys and rusqlite have their own wrap
 | npm | which 2.0.2 | ISC | [License text](docs/dependency-licenses/npm-which-2.0.2.txt) |
 | npm | why-is-node-running 3.2.1 | MIT | [License text](docs/dependency-licenses/npm-why-is-node-running-3.2.1.txt) |
 | npm | word-wrap 1.2.5 | MIT | [License text](docs/dependency-licenses/npm-word-wrap-1.2.5.txt) |
-| npm | ws 8.22.0 | MIT | [License text](docs/dependency-licenses/npm-ws-8.22.0.txt) |
+| npm | ws 8.23.1 | MIT | [License text](docs/dependency-licenses/npm-ws-8.23.1.txt) |
 | npm | xml-name-validator 5.0.0 | Apache-2.0 | [License text](docs/dependency-licenses/npm-xml-name-validator-5.0.0.txt) |
 | npm | xmlchars 2.2.0 | MIT | [License text](docs/dependency-licenses/npm-xmlchars-2.2.0.txt) |
 | npm | yocto-queue 0.1.0 | MIT | [License text](docs/dependency-licenses/npm-yocto-queue-0.1.0.txt) |
