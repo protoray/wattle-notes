@@ -79,7 +79,7 @@ export default function SidebarUtilities({
       <div id={controlsId} className="sidebar-utilities-controls" hidden={!expanded}>
         <button type="button" className="sidebar-action" onClick={onGoogle}>
           <Cloud size={17} aria-hidden="true" />
-          <span>Google Drive</span>
+          <span>Google Drive</span>{' '}
           <small>
             {account?.connected ? (account.unlocked ? 'Connected' : 'Locked') : 'Connect'}
           </small>

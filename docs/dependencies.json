@@ -4545,14 +4545,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "@asamuzakjp/css-color",
-    "version": "3.2.0",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-asamuzakjp-css-color-3.2.0.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "@babel/code-frame",
     "version": "7.29.7",
     "license": "MIT",
@@ -4681,46 +4673,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "@csstools/color-helpers",
-    "version": "5.1.0",
-    "license": "MIT-0",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-csstools-color-helpers-5.1.0.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "@csstools/css-calc",
-    "version": "2.1.4",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-csstools-css-calc-2.1.4.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "@csstools/css-color-parser",
-    "version": "3.1.0",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-csstools-css-color-parser-3.1.0.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "@csstools/css-parser-algorithms",
-    "version": "3.0.5",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-csstools-css-parser-algorithms-3.0.5.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "@csstools/css-tokenizer",
-    "version": "3.0.4",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-csstools-css-tokenizer-3.0.4.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "@eslint-community/eslint-utils",
     "version": "4.10.1",
     "license": "MIT",
@@ -4790,6 +4742,14 @@
     "license": "Apache-2.0",
     "development": true,
     "notice": "docs/dependency-licenses/npm-eslint-plugin-kit-0.4.1.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "@exodus/bytes",
+    "version": "1.16.0",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-exodus-bytes-1.16.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5233,14 +5193,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "agent-base",
-    "version": "7.1.4",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-agent-base-7.1.4.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "ajv",
     "version": "6.15.0",
     "license": "MIT",
@@ -5313,6 +5265,22 @@
   },
   {
     "ecosystem": "npm",
+    "name": "bcp-47-match",
+    "version": "3.0.0",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-bcp-47-match-3.0.0.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "bcp-47",
+    "version": "3.0.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-bcp-47-3.0.1.txt"
+  },
+  {
+    "ecosystem": "npm",
     "name": "brace-expansion",
     "version": "1.1.21",
     "license": "MIT",
@@ -5350,6 +5318,14 @@
     "license": "MIT",
     "development": true,
     "notice": "docs/dependency-licenses/npm-chalk-4.1.2.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "character-entities",
+    "version": "2.0.2",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-character-entities-2.0.2.txt"
   },
   {
     "ecosystem": "npm",
@@ -5401,14 +5377,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "cssstyle",
-    "version": "4.6.0",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-cssstyle-4.6.0.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "csstype",
     "version": "3.2.3",
     "license": "MIT",
@@ -5418,10 +5386,10 @@
   {
     "ecosystem": "npm",
     "name": "data-urls",
-    "version": "5.0.0",
+    "version": "8.0.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-data-urls-5.0.0.txt"
+    "notice": "docs/dependency-licenses/npm-data-urls-8.0.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5482,10 +5450,10 @@
   {
     "ecosystem": "npm",
     "name": "entities",
-    "version": "6.0.1",
+    "version": "9.0.0",
     "license": "BSD-2-Clause",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-entities-6.0.1.txt"
+    "notice": "docs/dependency-licenses/npm-entities-9.0.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5714,34 +5682,10 @@
   {
     "ecosystem": "npm",
     "name": "html-encoding-sniffer",
-    "version": "4.0.0",
+    "version": "7.0.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-html-encoding-sniffer-4.0.0.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "http-proxy-agent",
-    "version": "7.0.2",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-http-proxy-agent-7.0.2.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "https-proxy-agent",
-    "version": "7.0.6",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-https-proxy-agent-7.0.6.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "iconv-lite",
-    "version": "0.6.3",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-iconv-lite-0.6.3.txt"
+    "notice": "docs/dependency-licenses/npm-html-encoding-sniffer-7.0.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5774,6 +5718,30 @@
     "license": "MIT",
     "development": true,
     "notice": null
+  },
+  {
+    "ecosystem": "npm",
+    "name": "is-alphabetical",
+    "version": "2.0.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-is-alphabetical-2.0.1.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "is-alphanumerical",
+    "version": "2.0.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-is-alphanumerical-2.0.1.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "is-decimal",
+    "version": "2.0.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-is-decimal-2.0.1.txt"
   },
   {
     "ecosystem": "npm",
@@ -5818,18 +5786,18 @@
   {
     "ecosystem": "npm",
     "name": "js-yaml",
-    "version": "4.3.2",
+    "version": "4.3.3",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-js-yaml-4.3.2.txt"
+    "notice": "docs/dependency-licenses/npm-js-yaml-4.3.3.txt"
   },
   {
     "ecosystem": "npm",
     "name": "jsdom",
-    "version": "26.1.0",
+    "version": "31.3.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-jsdom-26.1.0.txt"
+    "notice": "docs/dependency-licenses/npm-jsdom-31.3.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -5906,10 +5874,10 @@
   {
     "ecosystem": "npm",
     "name": "lru-cache",
-    "version": "10.4.3",
-    "license": "ISC",
+    "version": "11.6.8",
+    "license": "BlueOak-1.0.0",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-lru-cache-10.4.3.txt"
+    "notice": "docs/dependency-licenses/npm-lru-cache-11.6.8.txt"
   },
   {
     "ecosystem": "npm",
@@ -5985,14 +5953,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "nwsapi",
-    "version": "2.2.28",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-nwsapi-2.2.28.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "obug",
     "version": "3.0.0",
     "license": "MIT",
@@ -6033,11 +5993,19 @@
   },
   {
     "ecosystem": "npm",
-    "name": "parse5",
-    "version": "7.3.0",
+    "name": "parse5-parser-stream",
+    "version": "8.1.1",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-parse5-7.3.0.txt"
+    "notice": "docs/dependency-licenses/npm-parse5-parser-stream-8.1.1.txt"
+  },
+  {
+    "ecosystem": "npm",
+    "name": "parse5",
+    "version": "8.1.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-parse5-8.1.1.txt"
   },
   {
     "ecosystem": "npm",
@@ -6169,22 +6137,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "rrweb-cssom",
-    "version": "0.8.0",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-rrweb-cssom-0.8.0.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "safer-buffer",
-    "version": "2.1.2",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-safer-buffer-2.1.2.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "saxes",
     "version": "6.0.0",
     "license": "ISC",
@@ -6265,14 +6217,6 @@
   },
   {
     "ecosystem": "npm",
-    "name": "symbol-tree",
-    "version": "3.2.4",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-symbol-tree-3.2.4.txt"
-  },
-  {
-    "ecosystem": "npm",
     "name": "tinybench",
     "version": "6.2.2",
     "license": "MIT",
@@ -6298,34 +6242,34 @@
   {
     "ecosystem": "npm",
     "name": "tldts-core",
-    "version": "6.1.86",
+    "version": "7.6.10",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-tldts-core-6.1.86.txt"
+    "notice": "docs/dependency-licenses/npm-tldts-core-7.6.10.txt"
   },
   {
     "ecosystem": "npm",
     "name": "tldts",
-    "version": "6.1.86",
+    "version": "7.6.10",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-tldts-6.1.86.txt"
+    "notice": "docs/dependency-licenses/npm-tldts-7.6.10.txt"
   },
   {
     "ecosystem": "npm",
     "name": "tough-cookie",
-    "version": "5.1.2",
+    "version": "6.1.1",
     "license": "BSD-3-Clause",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-tough-cookie-5.1.2.txt"
+    "notice": "docs/dependency-licenses/npm-tough-cookie-6.1.1.txt"
   },
   {
     "ecosystem": "npm",
     "name": "tr46",
-    "version": "5.1.1",
+    "version": "7.0.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-tr46-5.1.1.txt"
+    "notice": "docs/dependency-licenses/npm-tr46-7.0.0.txt"
   },
   {
     "ecosystem": "npm",
@@ -6369,6 +6313,14 @@
   },
   {
     "ecosystem": "npm",
+    "name": "undici",
+    "version": "8.14.1",
+    "license": "MIT",
+    "development": true,
+    "notice": "docs/dependency-licenses/npm-undici-8.14.1.txt"
+  },
+  {
+    "ecosystem": "npm",
     "name": "uri-js",
     "version": "4.4.1",
     "license": "BSD-2-Clause",
@@ -6402,42 +6354,34 @@
   {
     "ecosystem": "npm",
     "name": "w3c-xmlserializer",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-w3c-xmlserializer-5.0.0.txt"
+    "notice": "docs/dependency-licenses/npm-w3c-xmlserializer-6.0.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "webidl-conversions",
-    "version": "7.0.0",
+    "version": "8.0.1",
     "license": "BSD-2-Clause",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-webidl-conversions-7.0.0.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "whatwg-encoding",
-    "version": "3.1.1",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-whatwg-encoding-3.1.1.txt"
+    "notice": "docs/dependency-licenses/npm-webidl-conversions-8.0.1.txt"
   },
   {
     "ecosystem": "npm",
     "name": "whatwg-mimetype",
-    "version": "4.0.0",
+    "version": "5.0.0",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-whatwg-mimetype-4.0.0.txt"
+    "notice": "docs/dependency-licenses/npm-whatwg-mimetype-5.0.0.txt"
   },
   {
     "ecosystem": "npm",
     "name": "whatwg-url",
-    "version": "14.2.0",
+    "version": "17.3.2",
     "license": "MIT",
     "development": true,
-    "notice": "docs/dependency-licenses/npm-whatwg-url-14.2.0.txt"
+    "notice": "docs/dependency-licenses/npm-whatwg-url-17.3.2.txt"
   },
   {
     "ecosystem": "npm",
@@ -6462,14 +6406,6 @@
     "license": "MIT",
     "development": true,
     "notice": "docs/dependency-licenses/npm-word-wrap-1.2.5.txt"
-  },
-  {
-    "ecosystem": "npm",
-    "name": "ws",
-    "version": "8.23.1",
-    "license": "MIT",
-    "development": true,
-    "notice": "docs/dependency-licenses/npm-ws-8.23.1.txt"
   },
   {
     "ecosystem": "npm",

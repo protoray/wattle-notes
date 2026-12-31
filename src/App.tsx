@@ -771,9 +771,11 @@ export default function App() {
           </button>
         </div>
         <button className="vault-picker" onClick={() => void pickVault()} title={info.root}>
-          <span className="vault-avatar">{info.name[0].toUpperCase()}</span>
+          <span className="vault-avatar" aria-hidden="true">
+            {info.name[0].toUpperCase()}
+          </span>
           <span>
-            <strong>{info.name}</strong>
+            <strong>{info.name}</strong>{' '}
             <small>{native ? 'Workspace folder' : 'Browser preview'}</small>
           </span>
           <ChevronRight size={15} />
